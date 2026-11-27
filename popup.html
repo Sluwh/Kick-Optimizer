@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Kick Optimizer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="dot" id="status-dot"></span>
+      <h1>Kick Optimizer</h1>
+    </div>
+    <label class="switch" title="Activar o pausar todo">
+      <input type="checkbox" id="enabled" checked>
+      <span class="track"></span>
+    </label>
+  </header>
+
+  <section class="telemetry" id="telemetry-bar">
+    <div class="stat">
+      <span class="stat-val" id="stat-dom">—</span>
+      <span class="stat-lbl">Nodos DOM</span>
+    </div>
+    <div class="stat">
+      <span class="stat-val" id="stat-anim">—</span>
+      <span class="stat-lbl">Animaciones</span>
+    </div>
+    <div class="stat">
+      <span class="stat-val" id="stat-7tv">—</span>
+      <span class="stat-lbl">7TV</span>
+    </div>
+  </section>
+
+  <main class="controls" id="controls-list">
+    <label class="row">
+      <div class="row-text">
+        <span class="row-title">Bloquear trackers y telemetría</span>
+        <span class="row-sub">TikTok, Meta, Datadog, Datazoom, OneTrust</span>
+      </div>
+      <input type="checkbox" id="blockTelemetry" checked>
+      <span class="check"></span>
+    </label>
+
+    <label class="row">
+      <div class="row-text">
+        <span class="row-title">Bloquear banners y previews MP4</span>
+        <span class="row-sub">DoubleClick, Sodar y videos ocultos en tarjetas</span>
+      </div>
+      <input type="checkbox" id="blockAdsPreviews" checked>
+      <span class="check"></span>
+    </label>
+
+    <label class="row">
+      <div class="row-text">
+        <span class="row-title">Matar animaciones pulse y blurs</span>
+        <span class="row-sub">Frena los ~1.650 skeletons y filtros de GPU</span>
+      </div>
+      <input type="checkbox" id="animations" checked>
+      <span class="check"></span>
+    </label>
+
+    <label class="row">
+      <div class="row-text">
+        <span class="row-title">Virtualizar carruseles lejanos</span>
+        <span class="row-sub">No renderiza filas fuera de pantalla en Inicio</span>
+      </div>
+      <input type="checkbox" id="virtualDom" checked>
+      <span class="check"></span>
+    </label>
+
+    <label class="row">
+      <div class="row-text">
+        <span class="row-title">Frenar auto-play en Inicio</span>
+        <span class="row-sub">Pausa directos de portada hasta hacer clic</span>
+      </div>
+      <input type="checkbox" id="noBgVideo" checked>
+      <span class="check"></span>
+    </label>
+
+    <label class="row">
+      <div class="row-text">
+        <span class="row-title">Ocultar promos y Obtén KICKs</span>
+        <span class="row-sub">Limpia botones de compra y avisos de cookies</span>
+      </div>
+      <input type="checkbox" id="cleanUi" checked>
+      <span class="check"></span>
+    </label>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

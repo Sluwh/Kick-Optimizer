@@ -1,0 +1,38 @@
+[
+  {
+    "id": 101,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "||doubleclick.net^", "initiatorDomains": ["kick.com"] }
+  },
+  {
+    "id": 102,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "||googlesyndication.com^", "initiatorDomains": ["kick.com"] }
+  },
+  {
+    "id": 103,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "||adtrafficquality.google^", "initiatorDomains": ["kick.com"] }
+  },
+  {
+    "id": 104,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "||s0.2mdn.net^", "initiatorDomains": ["kick.com"] }
+  },
+  {
+    "id": 105,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "||web.kick.com/api/v1/channels/*/preview.mp4", "initiatorDomains": ["kick.com"] }
+  },
+  {
+    "id": 106,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": { "urlFilter": "||kick.com/img/animations/follow-animation.webm", "initiatorDomains": ["kick.com"] }
+  }
+]

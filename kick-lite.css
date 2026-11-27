@@ -1,0 +1,42 @@
+/* Kick Liviano - Optimización CSS segura para tooltips, chat virtualizado y 7TV */
+
+/* 1. Matar las ~1,650 animaciones infinitas (pulse/ping/skeleton) y filtros blur de GPU
+      IMPORTANTE: No tocar transition-duration global para no animar tooltips desde (0,0) */
+html[data-kl-enabled="1"][data-kl-animations="1"] [class*="animate-pulse"],
+html[data-kl-enabled="1"][data-kl-animations="1"] [class*="animate-ping"],
+html[data-kl-enabled="1"][data-kl-animations="1"] [class*="animate-bounce"],
+html[data-kl-enabled="1"][data-kl-animations="1"] [class*="skeleton"],
+html[data-kl-enabled="1"][data-kl-animations="1"] [class*="shimmer"] {
+  animation: none !important;
+}
+
+html[data-kl-enabled="1"][data-kl-animations="1"] *:not(#seventv-root):not(#seventv-root *) {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+html[data-kl-enabled="1"][data-kl-animations="1"] #nprogress .peg,
+html[data-kl-enabled="1"][data-kl-animations="1"] video[src*="follow-animation.webm"],
+html[data-kl-enabled="1"][data-kl-animations="1"] video[src*="/preview.mp4"] {
+  display: none !important;
+}
+
+/* 2. Virtualizar únicamente secciones/carruseles fuera de pantalla en Inicio/Explorar/Siguiendo
+      (Sin tocar #channel-chatroom ni contenedores con scroll virtualizado) */
+html[data-kl-enabled="1"][data-kl-virtual-dom="1"] section[class*="browse-section"],
+html[data-kl-enabled="1"][data-kl-virtual-dom="1"] div[class*="stream-carousel"] {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 265px;
+}
+
+/* 3. Limpiar banners publicitarios, popups de cookies OneTrust y carruseles promocionales */
+html[data-kl-enabled="1"][data-kl-clean-ui="1"] #onetrust-consent-sdk,
+html[data-kl-enabled="1"][data-kl-clean-ui="1"] .onetrust-pc-dark-filter,
+html[data-kl-enabled="1"][data-kl-clean-ui="1"] .ins-ghost,
+html[data-kl-enabled="1"][data-kl-clean-ui="1"] .banner-ads,
+html[data-kl-enabled="1"][data-kl-clean-ui="1"] [id^="google_ads_iframe"],
+html[data-kl-enabled="1"][data-kl-clean-ui="1"] iframe[src*="safeframe.googlesyndication.com"],
+html[data-kl-enabled="1"][data-kl-clean-ui="1"] iframe[src*="adtrafficquality.google"],
+html[data-kl-enabled="1"][data-kl-clean-ui="1"] section[data-testid="top-gifted-subs-channels"] {
+  display: none !important;
+}

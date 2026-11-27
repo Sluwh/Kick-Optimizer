@@ -1,0 +1,75 @@
+{
+  "manifest_version": 3,
+  "name": "Kick Optimizer",
+  "version": "1.0.0",
+  "description": "Extensión ultraligera (Manifest V3) para optimizar Kick.com sin romper 7TV ni el chat: bloquea trackers/telemetría, frena animaciones pesadas y virtualiza carruseles.",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "*://*.kick.com/*",
+    "*://*.tiktok.com/*",
+    "*://*.facebook.net/*",
+    "*://*.datadoghq-browser-agent.com/*",
+    "*://*.datadoghq.com/*",
+    "*://*.useinsider.com/*",
+    "*://*.quora.com/*",
+    "*://*.datazoom.io/*",
+    "*://*.litix.io/*",
+    "*://*.onetrust.com/*",
+    "*://*.googletagmanager.com/*",
+    "*://*.google-analytics.com/*",
+    "*://analytics.google.com/*",
+    "*://*.doubleclick.net/*",
+    "*://*.googlesyndication.com/*",
+    "*://*.adtrafficquality.google/*",
+    "*://*.2mdn.net/*",
+    "*://*.id5-sync.com/*",
+    "*://*.creativecdn.com/*",
+    "*://cdn.jsdelivr.net/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "telemetry",
+        "enabled": true,
+        "path": "rules_telemetry.json"
+      },
+      {
+        "id": "ads_previews",
+        "enabled": true,
+        "path": "rules_ads.json"
+      }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://kick.com/*",
+        "https://*.kick.com/*"
+      ],
+      "css": [
+        "kick-lite.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_title": "Kick Optimizer",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
