@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <title>Kick Optimizer</title>
@@ -11,7 +11,7 @@
       <span class="dot" id="status-dot"></span>
       <h1>Kick Optimizer</h1>
     </div>
-    <label class="switch" title="Activar o pausar todo">
+    <label class="switch" title="Enable or pause all optimizations">
       <input type="checkbox" id="enabled" checked>
       <span class="track"></span>
     </label>
@@ -20,11 +20,11 @@
   <section class="telemetry" id="telemetry-bar">
     <div class="stat">
       <span class="stat-val" id="stat-dom">—</span>
-      <span class="stat-lbl">Nodos DOM</span>
+      <span class="stat-lbl">DOM Nodes</span>
     </div>
     <div class="stat">
       <span class="stat-val" id="stat-anim">—</span>
-      <span class="stat-lbl">Animaciones</span>
+      <span class="stat-lbl">Animations</span>
     </div>
     <div class="stat">
       <span class="stat-val" id="stat-7tv">—</span>
@@ -35,7 +35,7 @@
   <main class="controls" id="controls-list">
     <label class="row">
       <div class="row-text">
-        <span class="row-title">Bloquear trackers y telemetría</span>
+        <span class="row-title">Block trackers & telemetry</span>
         <span class="row-sub">TikTok, Meta, Datadog, Datazoom, OneTrust</span>
       </div>
       <input type="checkbox" id="blockTelemetry" checked>
@@ -44,8 +44,8 @@
 
     <label class="row">
       <div class="row-text">
-        <span class="row-title">Bloquear banners y previews MP4</span>
-        <span class="row-sub">DoubleClick, Sodar y videos ocultos en tarjetas</span>
+        <span class="row-title">Block ad scripts & MP4 previews</span>
+        <span class="row-sub">DoubleClick, Sodar & hidden card previews</span>
       </div>
       <input type="checkbox" id="blockAdsPreviews" checked>
       <span class="check"></span>
@@ -53,8 +53,8 @@
 
     <label class="row">
       <div class="row-text">
-        <span class="row-title">Matar animaciones pulse y blurs</span>
-        <span class="row-sub">Frena los ~1.650 skeletons y filtros de GPU</span>
+        <span class="row-title">Kill pulse animations & blurs</span>
+        <span class="row-sub">Stops ~1,650 skeleton loops & GPU blur layers</span>
       </div>
       <input type="checkbox" id="animations" checked>
       <span class="check"></span>
@@ -62,8 +62,8 @@
 
     <label class="row">
       <div class="row-text">
-        <span class="row-title">Virtualizar carruseles lejanos</span>
-        <span class="row-sub">No renderiza filas fuera de pantalla en Inicio</span>
+        <span class="row-title">Virtualize off-screen carousels</span>
+        <span class="row-sub">Skips layout & paint for off-screen rows</span>
       </div>
       <input type="checkbox" id="virtualDom" checked>
       <span class="check"></span>
@@ -71,8 +71,8 @@
 
     <label class="row">
       <div class="row-text">
-        <span class="row-title">Frenar auto-play en Inicio</span>
-        <span class="row-sub">Pausa directos de portada hasta hacer clic</span>
+        <span class="row-title">Stop Home auto-play</span>
+        <span class="row-sub">Pauses front-page streams until clicked</span>
       </div>
       <input type="checkbox" id="noBgVideo" checked>
       <span class="check"></span>
@@ -80,8 +80,8 @@
 
     <label class="row">
       <div class="row-text">
-        <span class="row-title">Ocultar promos y Obtén KICKs</span>
-        <span class="row-sub">Limpia botones de compra y avisos de cookies</span>
+        <span class="row-title">Hide promos & Get KICKs</span>
+        <span class="row-sub">Removes promo banners & cookie popups</span>
       </div>
       <input type="checkbox" id="cleanUi" checked>
       <span class="check"></span>

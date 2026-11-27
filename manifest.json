@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Kick Optimizer",
   "version": "1.0.0",
-  "description": "Extensión ultraligera (Manifest V3) para optimizar Kick.com sin romper 7TV ni el chat: bloquea trackers/telemetría, frena animaciones pesadas y virtualiza carruseles.",
+  "description": "Lightweight Manifest V3 extension that speeds up Kick.com without breaking its UI or 7TV: blocks trackers, heavy animations, blurs, and auto-play.",
   "permissions": [
     "storage",
     "declarativeNetRequest"

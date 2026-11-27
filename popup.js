@@ -74,9 +74,9 @@
           document.getElementById('stat-7tv').textContent = '—';
           return;
         }
-        document.getElementById('stat-dom').textContent = res.domNodes.toLocaleString('es');
+        document.getElementById('stat-dom').textContent = res.domNodes.toLocaleString('en-US');
         document.getElementById('stat-anim').textContent = String(res.activeAnimations);
-        document.getElementById('stat-7tv').textContent = res.sevenTvActive ? 'Activo' : 'No';
+        document.getElementById('stat-7tv').textContent = res.sevenTvActive ? 'Active' : 'Off';
       });
     });
   }
